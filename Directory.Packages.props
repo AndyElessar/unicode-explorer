@@ -4,7 +4,7 @@
   <PropertyGroup>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <!-- Must match the SDK pinned in global.json -->
-    <AspNetCoreVersion>11.0.0</AspNetCoreVersion>
+    <AspNetCoreVersion>11.0.1</AspNetCoreVersion>
   </PropertyGroup>
 
   <ItemGroup>
